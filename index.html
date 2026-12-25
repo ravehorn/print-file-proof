@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="Personalize a sample coloring book, assemble a cover and 12 interior pages, and test a missing page or a duplicate order. Everything runs in this tab."
+    />
+    <link rel="icon" href="./book.svg" type="image/svg+xml" />
+    <title>Papertrail · Coloring book proof</title>
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand"><img src="./book.svg" alt="" width="44" height="36" />Papertrail</div>
+      <span class="local">Local demo</span>
+      <button class="link" id="about">How it works</button>
+    </header>
+    <main>
+      <h1>Coloring book proof</h1>
+      <p class="intro">One sample order, two printable PDFs. Nothing goes to a printer.</p>
+      <div class="layout">
+        <section class="studio" aria-label="Book preview">
+          <div class="paper">
+            <canvas width="1224" height="1584" id="preview" role="img" aria-label="Front cover"></canvas>
+          </div>
+          <div id="pager" class="pager" hidden>
+            <button type="button" aria-label="Previous page" id="previous">
+              <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></svg>
+            </button>
+            <span id="page" aria-live="polite"></span>
+            <button type="button" aria-label="Next page" id="next">
+              <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+            </button>
+          </div>
+          <div class="tabs" role="group" aria-label="Preview mode">
+            <button type="button" aria-pressed="true" id="front">Front cover</button>
+            <button type="button" aria-pressed="false" id="inside">Inside</button>
+          </div>
+        </section>
+        <section class="controls" aria-label="Sample order">
+          <div class="row">
+            <h2>Sample order</h2>
+            <span id="number">#1042</span>
+          </div>
+          <fieldset>
+            <legend>Rocket color</legend>
+            <div class="swatches">
+              <label style="--hue: #ff802b"
+                ><input type="radio" name="color" value="orange" aria-label="Orange" checked
+              /></label>
+              <label style="--hue: #309bff"
+                ><input type="radio" name="color" value="blue" aria-label="Blue"
+              /></label>
+              <label style="--hue: #9448eb"
+                ><input type="radio" name="color" value="purple" aria-label="Purple"
+              /></label>
+            </div>
+          </fieldset>
+          <label for="name">First name</label>
+          <input
+            type="text"
+            id="name"
+            value="Milo"
+            maxlength="24"
+            autocomplete="off"
+            spellcheck="false"
+            autocapitalize="words"
+            aria-describedby="hint"
+          />
+          <span id="hint" hidden
+            >Use a sample name of up to 18 Latin letters, spaces, apostrophes or hyphens.</span
+          >
+          <div class="files">
+            <h2>Print files</h2>
+            <a id="cover" aria-disabled="true" download="cover.pdf"
+              ><span>Cover · 1 page</span><span class="indicator"></span
+              ><span class="icon"
+                ><svg viewBox="0 0 24 24" aria-label="Download">
+                  <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" /></svg></span
+            ></a>
+            <a id="interior" aria-disabled="true" download="interior.pdf"
+              ><span>Interior · 12 pages</span><span class="indicator"></span
+              ><span class="icon"
+                ><svg viewBox="0 0 24 24" aria-label="Download">
+                  <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" /></svg></span
+            ></a>
+          </div>
+          <button type="button" id="build" disabled>Build print files</button>
+          <div class="actions">
+            <button type="button" class="link" id="remove" disabled>Remove page 7</button>
+            <button type="button" class="link" id="replay" disabled>Replay order</button>
+          </div>
+          <p id="status" role="status" aria-live="polite"></p>
+          <noscript>Enable JavaScript to build the sample PDFs in your browser.</noscript>
+        </section>
+      </div>
+    </main>
+
+    <dialog aria-labelledby="how">
+      <form method="dialog">
+        <button type="submit" class="close" aria-label="Close">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6" /></svg>
+        </button>
+      </form>
+      <h2 id="how">How it works</h2>
+      <ol>
+        <li>
+          <b>Customize one book.</b> Use a fictional name. Your browser creates a wraparound cover and 12
+          individual page PDFs from the illustrated template.
+        </li>
+        <li>
+          <b>Bind the pages.</b> The pages arrive out of order. Each file must match this design, its numbered
+          slot and the expected page size. Remove page 7 to see an incomplete book get blocked.
+        </li>
+        <li>
+          <b>Check delivery.</b> Each complete sample order receives one simulated print job. Replay the order
+          to test a repeated payment notification. A new design starts a new sample order.
+        </li>
+      </ol>
+      <p>
+        Download both files from the print file rows. The sample uses an 8.5 × 11 inch interior and a 17.25 ×
+        11.25 inch saddle-stitch cover with bleed. A print provider still needs to validate the files against
+        the selected product.
+      </p>
+      <p>
+        Everything runs in this tab. Reloading clears the sample orders. No store, payment or printer is
+        connected. The illustration was created with AI assistance.
+      </p>
+      <a class="source" href="./credits.txt">Credits and font licenses</a>
+    </dialog>
+  </body>
+</html>
