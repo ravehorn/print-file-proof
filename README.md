@@ -46,3 +46,9 @@ npm run preview
 ## Credits
 
 The artwork and page layouts are specific to this sample. The fox portrait was generated with OpenAI image generation. [Credits and third-party notices](public/credits.txt) include the bundled DM Sans and Fredoka font licenses.
+
+## Separate layout sample
+
+[Compare the same A4 product sheet in four languages](https://ravehorn.github.io/print-file-proof/layout/). The Arabic page mirrors the table and diagram. Check the six measurements and the ST-03 code against the other editions. [The single HTML file](public/layout/index.html) contains the vector illustration, font notices and downloadable four-page PDF. It also works offline.
+
+The product and the design brief are fictional. The design, code and example text were made with AI assistance. This is a layout exercise. A production job would use client-approved text and require a final language review.
