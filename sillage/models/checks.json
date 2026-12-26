@@ -1,0 +1,107 @@
+{
+  "creator": "ravehorn",
+  "project": "Sillage",
+  "description": "AI-assisted geometry. Units in mm. No CAM approval.",
+  "models": [
+    {
+      "key": "cove",
+      "degree": [
+        3,
+        3
+      ],
+      "spans": [
+        24,
+        12
+      ],
+      "unit": "mm",
+      "samples": 2701,
+      "rhino_error": 7.114303597610951e-14,
+      "step_error": 7.115216854489476e-11,
+      "step_volume": 1604004.3515048726,
+      "nu": 384,
+      "nv": 204,
+      "triangles": 156672,
+      "volume_mm3": 1603709.927979337,
+      "extent_mm": [
+        209.99678802490234,
+        107.37230682373047,
+        240.1399917602539
+      ],
+      "cg_intersections": 0,
+      "max_diagonal_midpoint_mm": 0.012024881396296584,
+      "interpolation_bound_mm": 0.04980600145209208,
+      "rounding_mm": 5.467623078897754e-06,
+      "total_bound_mm": 0.04981146907517098,
+      "stl_step_relative_volume_gap": 0.00018355531595615204,
+      "volume_integral_mm3": 1604004.3383167349,
+      "sampled_min_area_element": 71.93403114245243,
+      "files": {
+        "3dm": {
+          "file": "cove.3dm",
+          "bytes": 31796,
+          "sha256": "983da9562f5db04e674a047f912715e74779bbec954ad98a8f713cea33579eaa"
+        },
+        "step": {
+          "file": "cove.step",
+          "bytes": 50805,
+          "sha256": "e57289cd97fd4717c63a0e62b151f3ef2f122933adac5c7caad18c8cb5a3608c"
+        },
+        "stl": {
+          "file": "cove.stl",
+          "bytes": 7833684,
+          "sha256": "84d119f437380b73cc555873c861a7b29ae7903185441257b6bc67dee33f605d"
+        }
+      }
+    },
+    {
+      "key": "braid",
+      "degree": [
+        3,
+        3
+      ],
+      "spans": [
+        48,
+        12
+      ],
+      "unit": "mm",
+      "samples": 5365,
+      "rhino_error": 8.796105819285989e-14,
+      "step_error": 7.523249710384256e-11,
+      "step_volume": 806002.7112355991,
+      "nu": 624,
+      "nv": 120,
+      "triangles": 149760,
+      "volume_mm3": 805655.2356327754,
+      "extent_mm": [
+        239.98849487304688,
+        107.64974212646484,
+        233.01431274414062
+      ],
+      "cg_intersections": 0,
+      "max_diagonal_midpoint_mm": 0.012746285328601498,
+      "interpolation_bound_mm": 0.0496628214755108,
+      "rounding_mm": 5.583224436407049e-06,
+      "total_bound_mm": 0.04966840469994721,
+      "stl_step_relative_volume_gap": 0.00043110971958282285,
+      "volume_integral_mm3": 806002.7115994729,
+      "sampled_min_area_element": 81.35939695915795,
+      "files": {
+        "3dm": {
+          "file": "braid.3dm",
+          "bytes": 44474,
+          "sha256": "e15502777fc0951924f77923e991f0689f42fcb9d967a5f6a8a97756698832e9"
+        },
+        "step": {
+          "file": "braid.step",
+          "bytes": 92205,
+          "sha256": "579cfd1498e77e7f87a3d95658ab108c780c12f82da4f64c6fcf8cf1f91f7aff"
+        },
+        "stl": {
+          "file": "braid.stl",
+          "bytes": 7488084,
+          "sha256": "21a37fd7600439eba324843e753912b698a5cab46b573cc48fffc817b4a163dd"
+        }
+      }
+    }
+  ]
+}

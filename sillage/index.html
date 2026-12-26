@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Two AI-assisted sculptural forms. Inspect their periodic NURBS geometry, see the file checks and download native Rhino 8, STEP and STL studies in millimetres.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Cove · Sillage form studies</title>
+<link rel="icon" href="loop.svg">
+<link rel="stylesheet" href="study.css">
+<script defer src="studies.js"></script>
+<script defer src="geometry.js"></script>
+<script defer src="viewer.js"></script>
+<script defer src="study.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="check" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14"/><path d="M9.8 15.7 14.3 20.2 22.6 11.6"/></symbol>
+<symbol id="cube" viewBox="0 0 32 32"><path d="M16 1.5 29 8.6V23.4L16 30.5 3 23.4V8.6Z M3 8.6 16 16 29 8.6 M16 16V30.5"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 2V18 M5 11 12 18 19 11 M4 22H20"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12H21 M14 5 21 12 14 19"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M4 4 20 20 M20 4 4 20"/></symbol>
+<symbol id="reset-icon" viewBox="0 0 24 24"><path d="M3 11A9 9 0 1 1 4.5 17 M3 4V11H10"/></symbol>
+</svg>
+<header>
+<div class="brand"><img alt="" width="90" height="66" src="loop.svg">Sillage</div>
+<button id="report" class="under" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#check"/></svg><span>File checks</span></button>
+</header>
+<main>
+<section class="info" aria-labelledby="name">
+<p class="kicker"><span id="order">01</span> <span class="slash">/</span> Form studies</p>
+<h1 id="name">Cove</h1>
+<p class="caption"><span id="lead">A tapered rim turns into a broad heel.</span> <span id="bodycopy">One continuous surface runs through the opening.</span></p>
+<dl class="dimensions">
+<div><dt>Width</dt><dd id="width">210 mm</dd></div>
+<div><dt>Depth</dt><dd id="depth">107.4 mm</dd></div>
+<div><dt>Height</dt><dd id="height">240.1 mm</dd></div>
+</dl>
+<div class="actions">
+<button id="inspect" class="dark" aria-pressed="false" aria-controls="inspection"><svg aria-hidden="true"><use href="#cube"/></svg><span>Inspect in 3D</span></button>
+<button id="download" class="under" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#down"/></svg><span>Download files</span></button>
+</div>
+<noscript><p>Enable JavaScript for the interactive viewer, or choose a download.</p><p>Cove <a href="models/cove.3dm">Rhino</a> · <a href="models/cove.step">STEP</a> · <a href="models/cove.stl">STL</a></p><p>Braid <a href="models/braid.3dm">Rhino</a> · <a href="models/braid.step">STEP</a> · <a href="models/braid.stl">STL</a></p></noscript>
+</section>
+<section class="visual" aria-label="Sculpture gallery">
+<img id="studio" src="cove.jpg" alt="Limestone render of an asymmetric loop with a tapered rim and a wide rounded foot." width="1690" height="1199" fetchpriority="high">
+<div id="inspection" hidden>
+<canvas id="canvas" aria-label="Rotate the model with the arrow keys. Press plus and minus to zoom. R resets the view. Escape returns to the studio render." tabindex="0">Interactive inspection of the CAD surface.</canvas>
+<div class="modes" role="group" aria-label="Surface display">
+<button data-style="0" aria-pressed="true">Solid</button><button data-style="1" aria-pressed="false">Curves</button><button data-style="2" aria-pressed="false">Section</button>
+</div>
+<div class="viewtools" role="group" aria-label="Camera">
+<button id="zoomin" aria-label="Zoom in">+</button>
+<button id="zoomout" aria-label="Zoom out">−</button>
+<button id="reset" aria-label="Reset view"><svg aria-hidden="true"><use href="#reset-icon"/></svg></button>
+</div>
+</div>
+<div class="count" aria-hidden="true"><span id="current">01</span> / 02</div>
+<div class="gallerybar"><span id="material">Limestone study</span>
+<div class="arrows">
+<button id="prev" class="round" aria-label="Previous study"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+<button id="next" class="round" aria-label="Next study"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+</div></div>
+</section>
+</main>
+<footer><span>AI-assisted NURBS studies</span><span class="slash">/</span><a href="https://github.com/ravehorn" rel="noreferrer">@ravehorn</a></footer>
+<p id="status" role="status" aria-atomic="true" class="sr"></p>
+<dialog id="modal" aria-labelledby="dialogtitle" aria-describedby="note">
+<div class="panel">
+<div class="paneltop"><span id="modelname" class="kicker"></span><button id="cancel" class="round" aria-label="Close dialog"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+<h2 id="dialogtitle"></h2>
+<p id="note"></p>
+<div id="links"></div>
+<div id="results" hidden>
+<dl id="findings"></dl>
+<a class="under" href="models/checks.json" download><svg aria-hidden="true"><use href="#down"/></svg><span>Download check data</span></a>
+</div>
+<p class="disclaimer">Original AI-assisted geometry samples, built with McNeel’s rhino3dm and Open CASCADE. Desktop Rhino, CAM simulation, tool clearance and physical machining have not been tested.</p>
+<button id="switchdialog" class="under" type="button"><span>File checks</span></button>
+</div>
+</dialog>
+</body>
+</html>
