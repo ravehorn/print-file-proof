@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<title>Feldbirne · Winterkarte · Arbeitsprobe</title>
+<meta name="description" content="Die fiktive Winterkarte des Wirtshauses Feldbirne. Eine KI-gestützte Arbeitsprobe für mobile und gedruckte Speisekarten.">
+<link rel="icon" href="birne.svg">
+<link rel="preload" href="fonts/800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="karte.css">
+</head>
+<body id="oben">
+<div class="sheet">
+<a class="skip" href="#vorneweg">Zur Karte</a>
+<header><a class="brand" href="#oben"><img src="birne.svg" width="31" height="42" alt="">Feldbirne</a>
+<a class="download" href="Feldbirne-A4.pdf" aria-label="Druckansicht als A4-PDF öffnen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v19M4 13l8 8 8-8"/></svg>Druckansicht</a></header>
+<main>
+<div class="cover">
+<div class="title"><p class="eyebrow">Wirtshaus<span>/</span>Winterkarte</p>
+<h1>Feldbirne</h1>
+<p class="service">Mittags und abends · Preise in Euro</p></div>
+<img src="birnen.png" class="fruit" alt="" width="1254" height="1254" fetchpriority="high">
+</div>
+<nav aria-label="Speisen und Getränke"><a href="#vorneweg">Vorneweg</a><a href="#hauptgerichte">Hauptgerichte</a><a href="#suesses">Süßes</a><a href="#getraenke">Getränke</a></nav>
+<div class="columns">
+<section id="vorneweg" aria-labelledby="heading-0" tabindex="-1">
+<h2 id="heading-0"><span aria-hidden="true">01</span>Vorneweg</h2>
+<ul>
+<li><div class="line"><h3>Feldsalat</h3><span class="price">8,50<span class="sr"> Euro</span></span></div><p>Mit gerösteten Walnüssen, Birne und Vinaigrette.</p></li>
+<li><div class="line"><h3>Pastinakensuppe</h3><span class="price">7,00<span class="sr"> Euro</span></span></div><p>Cremige Pastinake mit Apfel und frischem Kerbel.</p></li>
+<li><div class="line"><h3>Ofenbrot</h3><span class="price">5,50<span class="sr"> Euro</span></span></div><p>Hausgebackenes Brot mit Kräuterbutter.</p></li>
+</ul></section>
+<section id="hauptgerichte" aria-labelledby="heading-1" tabindex="-1">
+<h2 id="heading-1"><span aria-hidden="true">02</span>Hauptgerichte</h2>
+<ul>
+<li><div class="line"><h3>Käsespätzle</h3><span class="price">15,50<span class="sr"> Euro</span></span></div><p>Hausgemachte Spätzle mit Bergkäse, Röstzwiebeln und Schnittlauch.</p></li>
+<li><div class="line"><h3>Forelle</h3><span class="price">23,00<span class="sr"> Euro</span></span></div><p>Gebratene Forelle aus der Region mit Wintergemüse und Petersilienkartoffeln.</p></li>
+<li><div class="line"><h3>Pilzragout</h3><span class="price">17,50<span class="sr"> Euro</span></span></div><p>Waldpilze in Rahm mit Semmelknödel und Petersilie.</p></li>
+</ul></section>
+<section id="suesses" aria-labelledby="heading-2" tabindex="-1">
+<h2 id="heading-2"><span aria-hidden="true">03</span>Süßes</h2>
+<ul>
+<li><div class="line"><h3>Warme Birne</h3><span class="price">8,00<span class="sr"> Euro</span></span></div><p>Geschmorte Birne mit Vanillecreme und Mandelkrokant.</p></li>
+<li><div class="line"><h3>Mohnknödel</h3><span class="price">8,50<span class="sr"> Euro</span></span></div><p>Hausgemachte Knödel mit Mohn auf Zwetschgenröster.</p></li>
+<li><div class="line"><h3>Apfelsorbet</h3><span class="price">5,00<span class="sr"> Euro</span></span></div><p>Feines Sorbet aus regionalen Äpfeln mit einem Hauch Zitrone.</p></li>
+</ul></section>
+<section id="getraenke" aria-labelledby="heading-3" tabindex="-1">
+<h2 id="heading-3"><span aria-hidden="true">04</span>Getränke</h2>
+<ul>
+<li><div class="line"><h3>Apfelschorle</h3><span class="price">4,00<span class="sr"> Euro</span></span></div><p>0,4 l · Saft von Streuobstwiesen, frisch gespritzt.</p></li>
+<li><div class="line"><h3>Traubensaft</h3><span class="price">3,50<span class="sr"> Euro</span></span></div><p>0,2 l · Naturtrüber Direktsaft aus deutschen Trauben.</p></li>
+<li><div class="line"><h3>Mineralwasser</h3><span class="price">3,00<span class="sr"> Euro</span></span></div><p>0,3 l · Feinperliges Wasser aus der Region.</p></li>
+</ul></section>
+</div></main>
+<footer><span>Fiktive Speisekarte · KI-gestützte Arbeitsprobe</span>
+<a class="press" href="Feldbirne-CMYK.pdf" aria-label="CMYK mit 3 mm Beschnitt als PDF öffnen">CMYK mit 3 mm Beschnitt</a><a href="#oben" class="top">Nach oben ↑</a>
+<img class="printcode" width="84" height="84" src="qr.svg" alt="QR-Code zur digitalen Speisekarte"></footer>
+</div></body></html>
