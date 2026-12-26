@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Einer für alle. Ein Jahr mit Akkuschrauber Nr. 07</title>
+<meta name="description" content="Ein fiktives Leihbuch mit zwölf Monatswerten, als interaktive Tabelle und getaggtes PDF. Freie Arbeitsprobe von ravehorn.">
+<meta name="theme-color" content="#faf6ec">
+<link rel="preload" href="fonts/titel.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="blatt.css">
+<link rel="icon" href="geraet-07.svg" type="image/svg+xml">
+</head>
+<body id="oben">
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header>
+  <div class="brand"><svg width="29" height="29" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#102941"/><path d="M6 17 17 6m-2 20 11-11" stroke="#faf6ec" stroke-width="4"/><circle cx="16" cy="16" r="3" fill="#ff6532"/></svg>IM LEIHLADEN</div>
+  <nav aria-label="Jahresblatt"><a href="#monate">Monatswerte</a><a href="#pruefung">PDF-Prüfung</a></nav>
+</header>
+<main id="inhalt">
+  <article>
+    <div class="hero">
+      <div class="intro">
+        <p class="meta">Jahresblatt 2026 <span aria-hidden="true">/</span> Nr. 07</p>
+        <h1>Einer für <br>alle.</h1>
+        <p class="lead">Ein Jahr mit einem Akkuschrauber im fiktiven Leihladen.</p>
+        <a class="pdf" href="Jahresblatt-2026.pdf"><span>Jahresblatt öffnen <small>PDF, 70 KiB</small></span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20 20 4M6 4h14v14"/></svg></a>
+      </div>
+      <img width="1200" height="760" src="geraet-07.svg" alt="Blaugrüner Akkuschrauber mit der Inventarnummer 07 auf dem Gehäuse. Daneben schwebt eine einzelne Schraube.">
+    </div>
+    <div class="daten">
+      <p><span>42</span> Ausleihen</p>
+      <p><span>126</span> Leihtage</p>
+      <p><span>3</span> Tage im Schnitt</p>
+    </div>
+    <div class="story">
+      <p>Das Regal hängt. Der Akkuschrauber wandert zurück in den Leihladen. Schon bei der nächsten Ausleihe könnte damit ein Küchentisch entstehen.</p>
+      <p>Im fiktiven Leihbuch für 2026 stehen 126 Leihtage. Der Schrauber war also an rund 35 von 100 Tagen verliehen.</p>
+    </div>
+    <section class="months" id="monate" aria-labelledby="frage">
+      <div class="copy">
+        <h2 id="frage">Mai oder September?</h2>
+        <p>Mit <b>6 Ausleihen</b> liegt der Mai vorn. Die meisten Tage außer Haus verbrachte der Schrauber im September, insgesamt <b>19 Tage</b>.</p>
+        <fieldset hidden id="vergleich"><legend>Die Balken zeigen</legend>
+          <div class="choice">
+          <label><input type="radio" name="ansicht" value="d" checked>Leihtage</label>
+          <label><input type="radio" name="ansicht" value="a">Ausleihen</label>
+          </div>
+        </fieldset>
+        <p class="scale" aria-live="polite" id="skala">Der längste Balken entspricht 19 Leihtagen im September.</p>
+        <a href="ausleihen.csv" download>Monatsdaten als CSV</a>
+      </div>
+      <table id="zahlen">
+        <caption>Alle Monate 2026</caption>
+        <thead><tr><th scope="col">Monat</th><th scope="col">Ausleihen</th><th scope="col">Leihtage</th><th aria-hidden="true" id="mass">Balken · Tage</th></tr></thead>
+        <tbody>
+<tr><th scope="row">Januar</th>
+<td>2</td><td>5</td>
+<td aria-hidden="true"><span class="balken" style="--a:33.3333%;--d:26.3158%"></span></td></tr>
+<tr><th scope="row">Februar</th>
+<td>2</td><td>7</td>
+<td aria-hidden="true"><span class="balken" style="--a:33.3333%;--d:36.8421%"></span></td></tr>
+<tr><th scope="row">März</th>
+<td>4</td><td>10</td>
+<td aria-hidden="true"><span class="balken" style="--a:66.6667%;--d:52.6316%"></span></td></tr>
+<tr><th scope="row">April</th>
+<td>5</td><td>14</td>
+<td aria-hidden="true"><span class="balken" style="--a:83.3333%;--d:73.6842%"></span></td></tr>
+<tr><th scope="row">Mai</th>
+<td><strong>6</strong></td><td>13</td>
+<td aria-hidden="true"><span class="balken" style="--a:100.0%;--d:68.4211%"></span></td></tr>
+<tr><th scope="row">Juni</th>
+<td>3</td><td>9</td>
+<td aria-hidden="true"><span class="balken" style="--a:50.0%;--d:47.3684%"></span></td></tr>
+<tr><th scope="row">Juli</th>
+<td>2</td><td>7</td>
+<td aria-hidden="true"><span class="balken" style="--a:33.3333%;--d:36.8421%"></span></td></tr>
+<tr><th scope="row">August</th>
+<td>2</td><td>8</td>
+<td aria-hidden="true"><span class="balken" style="--a:33.3333%;--d:42.1053%"></span></td></tr>
+<tr><th scope="row">September</th>
+<td>5</td><td><strong>19</strong></td>
+<td aria-hidden="true"><span class="balken" style="--a:83.3333%;--d:100.0%"></span></td></tr>
+<tr><th scope="row">Oktober</th>
+<td>4</td><td>12</td>
+<td aria-hidden="true"><span class="balken" style="--a:66.6667%;--d:63.1579%"></span></td></tr>
+<tr><th scope="row">November</th>
+<td>4</td><td>14</td>
+<td aria-hidden="true"><span class="balken" style="--a:66.6667%;--d:73.6842%"></span></td></tr>
+<tr><th scope="row">Dezember</th>
+<td>3</td><td>8</td>
+<td aria-hidden="true"><span class="balken" style="--a:50.0%;--d:42.1053%"></span></td></tr>
+        </tbody>
+        <tfoot><tr><th scope="row">Gesamt</th><td>42</td><td>126</td><td aria-hidden="true"></td></tr></tfoot>
+      </table>
+    </section>
+    <section class="notizen">
+      <div><h2>So zählen wir</h2><p>Eine Ausleihe beginnt mit der Ausgabe. Jeder volle Kalendertag außer Haus zählt als Leihtag. In diesem Beispiel enden alle Ausleihen im selben Monat.</p></div>
+      <div><h2>Was offenbleibt</h2><p>Wie oft der Motor lief, verrät das Leihbuch nicht. Dieselbe Person kann mehrmals ausleihen. Die Zahlen sagen daher auch nichts über die Zahl der Haushalte.</p></div>
+    </section>
+    <section id="pruefung">
+      <h2>PDF-Prüfung</h2>
+      <div class="details">
+        <p>Das <a href="Jahresblatt-2026.pdf">zweiseitige PDF</a> enthält vier Lesezeichen, ein Bild mit Alternativtext und eine Tabelle mit zugeordneten Zeilen- und Spaltenköpfen.</p>
+        <p>veraPDF 1.30.4 meldet im Prüfprofil PDF/UA-1 bei 5 564 maschinellen Prüfungen keinen Fehler. Die inhaltliche Qualität und die tatsächliche Nutzung mit einem Screenreader brauchen eine eigene Beurteilung. Ein PAC-Test steht aus.</p>
+        <details><summary>Technische Nachweise</summary>
+          <p>Die PDF-Struktur wurde mit den Monatsdaten abgeglichen. Allen 26 Zahlen in der Tabelle sind der zugehörige Zeilenkopf und die jeweilige Messgröße zugeordnet.</p>
+          <p><a href="veraPDF.xml" download>Prüfprotokoll mit 106 Regeln (XML)</a></p>
+          <p>SHA-256 des PDFs <code>77ae9f931ba4555c5119159201068347b2214b92c9255d3f37c82e59213b3722</code></p>
+        </details>
+      </div>
+    </section>
+  </article>
+</main>
+<footer><span>Freie, KI-unterstützte Arbeitsprobe von <a href="https://github.com/ravehorn">@ravehorn</a> · Fiktive Daten</span><a href="#oben">Nach oben ↑</a></footer>
+<script>
+const choice=document.querySelector('#vergleich');
+const change=()=>{
+  const counts=choice.querySelector('input:checked').value==='a';
+  document.querySelector('#zahlen').classList.toggle('loans',counts);
+  document.querySelector('#mass').textContent=counts?'Balken · Ausleihen':'Balken · Tage';
+  document.querySelector('#skala').textContent=counts?'Der längste Balken entspricht 6 Ausleihen im Mai.':'Der längste Balken entspricht 19 Leihtagen im September.';
+};
+choice.addEventListener('change',change);
+window.addEventListener('pageshow',change);
+choice.hidden=false;
+change();
+</script>
+</body>
+</html>
