@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Borrowed Bell · Word to EPUB 3</title>
+<meta name="description" content="Compare a short Word manuscript with its reflowable EPUB 3. Read the story, adjust the text size or download both files.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e31;--green:#1d6259;--light:#f9f8ef;--line:#b8c0b3;--accent:#af3e22;
+ font:100%/1.5 "Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#dce1dc}
+body{margin:0 auto;width:min(67rem,94%);padding:clamp(1rem,3vw,2.25rem) 0}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover,summary:hover{color:var(--accent)}
+a:focus-visible,summary:focus-visible,input:focus-visible+span{outline:3px solid var(--accent);outline-offset:3px}
+.mast,footer,.links,.size,.choices{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+.mast,footer{justify-content:space-between}
+.mast{padding:0 0 1.15rem;border-bottom:2px solid;font-weight:600}
+.mast>span,.label{font-size:.77rem;letter-spacing:.11em;text-transform:uppercase;font-weight:700}
+.links a{display:flex;align-items:center;justify-content:center;min-height:44px;font-size:.95rem;
+ padding:.5rem 1rem;border-radius:6px;border:1px solid var(--green);text-decoration:none}
+.links a:first-child{color:#fff;background:var(--green)}
+.links a:hover{color:#fff;background:var(--ink);border-color:var(--ink)}
+main{display:grid;grid-template-columns: minmax(15rem, 3fr) minmax(0, 5fr);align-items:start;
+ gap:clamp(2rem,4vw,4rem);padding:1.75rem 0}
+h1,h2,p{margin:0}
+h1,h2,article{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+h1{font-size:clamp(3.2rem,5.6vw,4.7rem);line-height:1;letter-spacing:-.043em;text-wrap:balance}
+aside{min-width:0;padding:1.65rem 0}
+aside>p{margin-top:1.15rem;max-width:34ch}
+nav{display:grid;gap:.6rem;margin-top:2rem;padding-block:1.25rem;border-block:1px solid var(--line)}
+nav a{font:1.28rem/1.55 Georgia,serif;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.number{color:var(--accent);font:600 .85rem/1.4 "Helvetica Neue",Arial,sans-serif;
+ font-variant-numeric:tabular-nums;letter-spacing:.05em;margin-right:.85rem}
+details{margin-top:1.6rem;font-size:.91rem;overflow-wrap:anywhere}
+summary{cursor:pointer;font-weight:650;color:var(--green)}
+details p,pre{margin-top:.7rem;max-width:42ch}
+pre{font: .8rem/1.5 ui-monospace,monospace;white-space:pre-wrap}
+code{font-size:.8rem}
+.paper{min-width:0;background:var(--light);padding:clamp(1.35rem,4vw,3rem) clamp(1.4rem,5vw,4rem)}
+.size{justify-content:space-between;padding-bottom:1.05rem;border-bottom:1px solid var(--line);margin-bottom:1.85rem}
+.choices{gap:.15rem}
+label{position:relative;cursor:pointer}
+input{position:absolute;opacity:0}
+label span{display:inline-block;padding:.52rem .68rem;font-size:.88rem;font-weight:600;border-radius:5px;border:1px solid transparent}
+label:hover span{border-color:var(--green)}
+input:checked+span{color:white;background:var(--ink)}
+article{font-size:1.23rem;line-height:1.52;overflow-wrap:anywhere}
+.paper:has(#larger:checked) article{font-size:1.5375rem}
+.paper:has(#largest:checked) article{font-size:1.845rem}
+section{scroll-margin:1.4rem}
+section+section{padding-top:2.4em}
+h2{font-size:1.67em;letter-spacing:-.03em;line-height:1.15;margin-bottom:.65em}
+article p+p{text-indent:1.2em}
+hr{margin:1.35em auto;width:17%;border:0;border-top:1.5px solid var(--accent)}
+footer{padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem}
+@media(max-width:50rem){
+ body{width:min(94%,39rem)}
+ main{grid-template-columns:minmax(0,1fr);gap:1.25rem;padding:1rem 0}
+ aside{padding:.35rem 0 0}
+ h1{font-size:clamp(2.4rem,7.8vw,3.8rem)}
+ aside>p{margin-top:.7rem;max-width:none}
+ nav{display:flex;gap:.5rem 1.25rem;flex-wrap:wrap;align-items:center;
+ margin-top:1rem;padding-block:.65rem}
+ nav a{font-size:1.13rem}
+ .number{margin-right:.45rem}
+ details{margin-top:.85rem}
+ .size{margin-bottom:1.3rem}
+}
+@media(max-width:36rem){
+ .links{width:100%;gap:.45rem}
+ .links a{flex:auto;font-size:.88rem;padding:.45rem .35rem}
+ .mast{padding-bottom:.8rem}
+ .paper{padding:1.05rem}
+ .size{gap:.35rem;padding-bottom:.8rem}
+ label span{padding:.45rem}
+}
+@media(forced-colors:active){input:checked+span{border:3px solid ButtonText}}
+@supports not selector(:has(input:checked)){.size{display:none}}
+@media print{
+ body{width:100%;background:#fff}
+ .mast,.size,footer,nav,details{display:none}
+ main{display:block}
+ article{font-size:12pt}
+ .paper{padding:0;background:#fff}
+ h1{font-size:27pt}
+ h2{break-after:avoid}
+}
+</style>
+</head>
+<body id="top">
+<header class="mast"><span>Word to EPUB 3</span>
+<div class="links"><a download href="the-borrowed-bell.epub">Download EPUB</a><a download href="the-borrowed-bell.docx">Source DOCX</a></div>
+</header>
+<main>
+<aside aria-label="About the book">
+<h1>The Borrowed Bell</h1>
+<p>Original fiction written by AI for this conversion sample.</p>
+<nav aria-label="Chapters"><a href="#ch1"><span class="number">01</span>The card</a><a href="#ch2"><span class="number">02</span>The crossing</a></nav>
+<details><summary>EPUBCheck v5.4.0 passed</summary>
+<p>All 13 paragraphs match the Word text. The EPUB preserves emphasis, tags the German notice and marks the scene change with a labelled separator.</p>
+<pre>Validating using EPUB version 3.4 rules.
+No errors or warnings detected.
+Messages: 0 fatals / 0 errors / 0 warnings / 0 infos
+
+EPUBCheck completed</pre>
+<p>EPUB SHA-256<br><code>cefb5ba2422484dd0e8410d69ed5a533d1c65825eca853906b7a11dcc3e915e6</code></p>
+</details>
+</aside>
+<div class="paper">
+<div class="size"><span id="size" class="label">Text size</span>
+<div class="choices" role="radiogroup" aria-labelledby="size">
+<label><input name="zoom" id="regular" type="radio" checked><span>100%</span></label>
+<label><input name="zoom" id="larger" type="radio"><span>125%</span></label>
+<label><input name="zoom" id="largest" type="radio"><span>150%</span></label>
+</div></div>
+<article aria-label="Story preview"><section id="ch1" aria-labelledby="h1"><h2 id="h1">The card</h2>
+<p>The library lent out six ladders, a tandem bicycle and a stuffed fox. The fox kept birds out of the cherries and had a waiting list until August.</p>
+<p>On my first morning behind the desk I found a brass bell thirteen years overdue.</p>
+<p>“Leave it,” said my mother, packing her slippers into a box. “Your father’s using it.”</p>
+<p>My father had been dead for <em>eleven</em> years.</p>
+<p>On the back of the card he’d written <i lang="de-DE">Bitte zweimal läuten.</i> Underneath, for the summer visitors, <em>Please ring twice.</em></p>
+<hr aria-label="Scene change"/>
+<p>That afternoon I caught the bus to the address on the card. The road ran out at the river.</p>
+</section><section id="ch2" aria-labelledby="h2"><h2 id="h2">The crossing</h2>
+<p>On the landing stage, just above my head, hung the bell. A wooden spoon served as a handle. My father could mend anything with the wrong parts.</p>
+<p>I rang twice.</p>
+<p>A woman rowed across. She let the boat nose in beside the steps and looked at my library badge.</p>
+<p>“Oh,” she said. “How much do we owe?”</p>
+<p>She lifted a biscuit tin from under the seat. Inside were coins sorted by size and a paper twist of banknotes. They’d been saving for the fine.</p>
+<p>“Do you have a pencil?” I asked.</p>
+<p>I drew a line through my father’s name. In the space marked <strong>Borrower</strong> I wrote <em>Both banks</em>.</p>
+</section></article>
+</div>
+</main>
+<footer><span>Reflowable EPUB 3 · 6,070 bytes</span><a href="#top">Back to top</a></footer>
+</body></html>
